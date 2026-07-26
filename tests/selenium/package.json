@@ -1,0 +1,17 @@
+{
+  "name": "smart-hydration-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Selenium E2E and Android mobile-web test automation for Smart Hydration Monitoring System.",
+  "scripts": {
+    "test:web": "node runners/web-e2e.js",
+    "test:android": "node runners/android-mobile-web.js",
+    "test:all": "npm run test:web && APPEND_REPORTS=1 npm run test:android",
+    "report": "node runners/report-summary.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "selenium-webdriver": "^4.34.0"
+  }
+}

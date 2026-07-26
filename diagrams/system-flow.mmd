@@ -1,0 +1,11 @@
+flowchart TD
+  User[User] --> UI[React Frontend]
+  UI --> API[Express API]
+  API --> Auth[JWT Auth]
+  API --> Engine[Hydration Recommendation Engine]
+  API --> DB[(MongoDB)]
+  API --> Weather[OpenWeather API]
+  Engine --> Goal[Personalized Daily Goal]
+  Engine --> Risk[Risk Prediction]
+  Goal --> UI
+  Risk --> UI

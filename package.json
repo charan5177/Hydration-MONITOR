@@ -1,0 +1,23 @@
+{
+  "name": "smart-hydration-monitoring-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack MERN health-tech project for personalized water intake recommendation using weather and activity analysis.",
+  "type": "module",
+  "main": "api/index.js",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "install:test": "npm install --prefix tests/selenium",
+    "dev": "concurrently \"npm run start --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run build --prefix client && npm run start --prefix server",
+    "build": "npm run build --prefix client",
+    "test": "npm test --prefix server",
+    "test:selenium:web": "npm run test:web --prefix tests/selenium",
+    "test:selenium:android": "npm run test:android --prefix tests/selenium",
+    "test:selenium:all": "npm run test:all --prefix tests/selenium"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "wait-on": "^8.0.4"
+  }
+}

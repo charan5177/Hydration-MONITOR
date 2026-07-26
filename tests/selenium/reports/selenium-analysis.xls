@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+  xmlns:x="urn:schemas-microsoft-com:office:excel"
+  xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+  xmlns:html="http://www.w3.org/TR/REC-html40">
+  
+    <Worksheet ss:Name="Summary">
+      <Table>
+        
+          <Row><Cell><Data ss:Type="String">Suite</Data></Cell><Cell><Data ss:Type="String">Platform</Data></Cell><Cell><Data ss:Type="String">Passed</Data></Cell><Cell><Data ss:Type="String">Failed</Data></Cell><Cell><Data ss:Type="String">Total</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="Number">8</Data></Cell><Cell><Data ss:Type="Number">0</Data></Cell><Cell><Data ss:Type="Number">8</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="String">Android Mobile Web E2E</Data></Cell><Cell><Data ss:Type="String">Chrome Android Emulation</Data></Cell><Cell><Data ss:Type="Number">3</Data></Cell><Cell><Data ss:Type="Number">0</Data></Cell><Cell><Data ss:Type="Number">3</Data></Cell></Row>
+        
+      </Table>
+    </Worksheet>
+  
+    <Worksheet ss:Name="Detailed Results">
+      <Table>
+        
+          <Row><Cell><Data ss:Type="String">S.No</Data></Cell><Cell><Data ss:Type="String">Suite</Data></Cell><Cell><Data ss:Type="String">Platform</Data></Cell><Cell><Data ss:Type="String">Scenario</Data></Cell><Cell><Data ss:Type="String">Status</Data></Cell><Cell><Data ss:Type="String">Duration ms</Data></Cell><Cell><Data ss:Type="String">Details</Data></Cell><Cell><Data ss:Type="String">Executed At</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">1</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">API health check confirms MongoDB connection</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">43</Data></Cell><Cell><Data ss:Type="String">API and MongoDB are connected</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:05.178Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">2</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">Register a new real user account</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">2071</Data></Cell><Cell><Data ss:Type="String">Registered selenium.web.1785062642810@example.com</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:07.264Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">3</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">Dashboard renders personalized hydration metrics</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">27</Data></Cell><Cell><Data ss:Type="String">Dashboard cards and tracker rendered</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:07.292Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">4</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">Water tracking page accepts user workflow</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">112</Data></Cell><Cell><Data ss:Type="String">Quick-add workflow completed</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:07.405Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">5</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">Analytics page loads health-tech charts</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">112</Data></Cell><Cell><Data ss:Type="String">Analytics route loaded</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:07.517Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">6</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">Recommendation algorithm page is visible</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">41</Data></Cell><Cell><Data ss:Type="String">Goal recommendation page loaded</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:07.559Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">7</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">Profile and settings routes are available</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">87</Data></Cell><Cell><Data ss:Type="String">Profile and settings loaded</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:07.648Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">8</Data></Cell><Cell><Data ss:Type="String">Selenium E2E Web</Data></Cell><Cell><Data ss:Type="String">Chrome Desktop</Data></Cell><Cell><Data ss:Type="String">Admin dashboard route opens for seeded/admin users or displays protected UI</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">25</Data></Cell><Cell><Data ss:Type="String">Admin route loaded</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:07.677Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">9</Data></Cell><Cell><Data ss:Type="String">Android Mobile Web E2E</Data></Cell><Cell><Data ss:Type="String">Chrome Android Emulation</Data></Cell><Cell><Data ss:Type="String">Mobile API health check</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">26</Data></Cell><Cell><Data ss:Type="String">API ready for mobile flow</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:09.766Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">10</Data></Cell><Cell><Data ss:Type="String">Android Mobile Web E2E</Data></Cell><Cell><Data ss:Type="String">Chrome Android Emulation</Data></Cell><Cell><Data ss:Type="String">Android-sized register flow</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">2111</Data></Cell><Cell><Data ss:Type="String">Mobile account registered selenium.android.1785062648470@example.com</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:11.882Z</Data></Cell></Row>
+        
+          <Row><Cell><Data ss:Type="Number">11</Data></Cell><Cell><Data ss:Type="String">Android Mobile Web E2E</Data></Cell><Cell><Data ss:Type="String">Chrome Android Emulation</Data></Cell><Cell><Data ss:Type="String">Mobile dashboard and navigation render without overflow failure</Data></Cell><Cell><Data ss:Type="String">PASSED</Data></Cell><Cell><Data ss:Type="Number">125</Data></Cell><Cell><Data ss:Type="String">Mobile dashboard, tracking, and analytics loaded</Data></Cell><Cell><Data ss:Type="String">2026-07-26T10:44:12.008Z</Data></Cell></Row>
+        
+      </Table>
+    </Worksheet>
+  
+</Workbook>
