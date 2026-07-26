@@ -1,101 +1,101 @@
 [
   {
-    "executedAt": "2026-07-26T10:44:05.178Z",
+    "executedAt": "2026-07-26T11:04:58.563Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "API health check confirms MongoDB connection",
     "status": "PASSED",
-    "durationMs": 43,
+    "durationMs": 14,
     "details": "API and MongoDB are connected"
   },
   {
-    "executedAt": "2026-07-26T10:44:07.264Z",
+    "executedAt": "2026-07-26T11:04:59.826Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "Register a new real user account",
     "status": "PASSED",
-    "durationMs": 2071,
-    "details": "Registered selenium.web.1785062642810@example.com"
+    "durationMs": 1261,
+    "details": "Registered selenium.web.1785063895644@example.com"
   },
   {
-    "executedAt": "2026-07-26T10:44:07.292Z",
+    "executedAt": "2026-07-26T11:04:59.850Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "Dashboard renders personalized hydration metrics",
     "status": "PASSED",
-    "durationMs": 27,
+    "durationMs": 23,
     "details": "Dashboard cards and tracker rendered"
   },
   {
-    "executedAt": "2026-07-26T10:44:07.405Z",
+    "executedAt": "2026-07-26T11:04:59.942Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "Water tracking page accepts user workflow",
     "status": "PASSED",
-    "durationMs": 112,
+    "durationMs": 92,
     "details": "Quick-add workflow completed"
   },
   {
-    "executedAt": "2026-07-26T10:44:07.517Z",
+    "executedAt": "2026-07-26T11:05:00.007Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "Analytics page loads health-tech charts",
     "status": "PASSED",
-    "durationMs": 112,
+    "durationMs": 64,
     "details": "Analytics route loaded"
   },
   {
-    "executedAt": "2026-07-26T10:44:07.559Z",
+    "executedAt": "2026-07-26T11:05:00.029Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "Recommendation algorithm page is visible",
     "status": "PASSED",
-    "durationMs": 41,
+    "durationMs": 22,
     "details": "Goal recommendation page loaded"
   },
   {
-    "executedAt": "2026-07-26T10:44:07.648Z",
+    "executedAt": "2026-07-26T11:05:00.053Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "Profile and settings routes are available",
     "status": "PASSED",
-    "durationMs": 87,
+    "durationMs": 23,
     "details": "Profile and settings loaded"
   },
   {
-    "executedAt": "2026-07-26T10:44:07.677Z",
+    "executedAt": "2026-07-26T11:05:00.069Z",
     "suite": "Selenium E2E Web",
     "platform": "Chrome Desktop",
     "scenario": "Admin dashboard route opens for seeded/admin users or displays protected UI",
     "status": "PASSED",
-    "durationMs": 25,
+    "durationMs": 16,
     "details": "Admin route loaded"
   },
   {
-    "executedAt": "2026-07-26T10:44:09.766Z",
+    "executedAt": "2026-07-26T11:05:01.730Z",
     "suite": "Android Mobile Web E2E",
     "platform": "Chrome Android Emulation",
     "scenario": "Mobile API health check",
     "status": "PASSED",
-    "durationMs": 26,
+    "durationMs": 16,
     "details": "API ready for mobile flow"
   },
   {
-    "executedAt": "2026-07-26T10:44:11.882Z",
+    "executedAt": "2026-07-26T11:05:03.079Z",
     "suite": "Android Mobile Web E2E",
     "platform": "Chrome Android Emulation",
     "scenario": "Android-sized register flow",
     "status": "PASSED",
-    "durationMs": 2111,
-    "details": "Mobile account registered selenium.android.1785062648470@example.com"
+    "durationMs": 1346,
+    "details": "Mobile account registered selenium.android.1785063900679@example.com"
   },
   {
-    "executedAt": "2026-07-26T10:44:12.008Z",
+    "executedAt": "2026-07-26T11:05:03.169Z",
     "suite": "Android Mobile Web E2E",
     "platform": "Chrome Android Emulation",
     "scenario": "Mobile dashboard and navigation render without overflow failure",
     "status": "PASSED",
-    "durationMs": 125,
+    "durationMs": 88,
     "details": "Mobile dashboard, tracking, and analytics loaded"
   }
 ]
