@@ -14,7 +14,8 @@
     "test": "npm test --prefix server",
     "test:selenium:web": "npm run test:web --prefix tests/selenium",
     "test:selenium:android": "npm run test:android --prefix tests/selenium",
-    "test:selenium:all": "npm run test:all --prefix tests/selenium"
+    "test:selenium:all": "npm run test:all --prefix tests/selenium",
+    "test:all-testcases": "node tests/all-testcases/run-all-testcases.mjs"
   },
   "devDependencies": {
     "concurrently": "^9.2.0",

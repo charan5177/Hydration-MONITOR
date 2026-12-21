@@ -1,0 +1,117 @@
+name: all testcases
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  run-all-testcases:
+    name: Run All Test Cases & Generate Excel Report
+    runs-on: ubuntu-latest
+    services:
+      mongo:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --eval 'db.adminCommand(\"ping\")'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      PORT: 5002
+      HOST: 127.0.0.1
+      MONGODB_URI: mongodb://127.0.0.1:27017/smart_hydration_all_testcases_ci
+      JWT_SECRET: github_actions_all_testcases_secret
+      JWT_EXPIRES_IN: 7d
+      CLIENT_URL: http://127.0.0.1:5002
+      NODE_ENV: test
+      E2E_BASE_URL: http://127.0.0.1:5002
+      VITE_API_URL: /api
+      RUN_E2E: "1"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install root dependencies
+        run: npm ci
+
+      - name: Install backend dependencies
+        run: npm ci --prefix server
+
+      - name: Install frontend dependencies
+        run: npm ci --prefix client
+
+      - name: Install Selenium dependencies
+        run: npm ci --prefix tests/selenium
+
+      - name: Build frontend
+        run: npm run build --prefix client
+
+      - name: Start full-stack application
+        run: |
+          npm run start --prefix server > server.log 2>&1 &
+          echo $! > server.pid
+          npx wait-on http://127.0.0.1:5002/health
+
+      - name: Run all test cases and create Excel sheet
+        run: npm run test:all-testcases
+
+      - name: Stop full-stack application
+        if: always()
+        run: |
+          if [ -f server.pid ]; then
+            kill "$(cat server.pid)" 2>/dev/null || true
+          fi
+
+      - name: Upload Excel test report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: all-testcases-excel-report
+          path: |
+            outputs/test-reports/All_Test_Cases_Report.xlsx
+            outputs/test-reports/all-testcases-results.json
+            tests/selenium/reports
+
+      - name: Write workflow summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+
+          p = Path("outputs/test-reports/all-testcases-results.json")
+          if not p.exists():
+              print("## all testcases\n\nNo results file was generated.")
+          else:
+              data = json.loads(p.read_text(encoding="utf-8"))
+              s = data["summary"]
+              print("## all testcases")
+              print()
+              print("| Metric | Value |")
+              print("| --- | ---: |")
+              print(f"| Total | {s['total']} |")
+              print(f"| Passed | {s['passed']} |")
+              print(f"| Failed | {s['failed']} |")
+              print(f"| Skipped | {s['skipped']} |")
+              print()
+              print("Excel report uploaded as artifact `all-testcases-excel-report` (`outputs/test-reports/All_Test_Cases_Report.xlsx`).")
+          PY
